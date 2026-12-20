@@ -208,6 +208,7 @@ The Drupal AI ecosystem that matured in 2025-2026: a provider-agnostic core, age
 - [Olivero](https://www.drupal.org/docs/core-modules-and-themes/core-themes/olivero-theme) - Core default front-end theme.
 - [Radix](https://www.drupal.org/project/radix) - Bootstrap-based base theme with a modern build pipeline.
 - [Storybook integration](https://www.drupal.org/project/storybook) - Storybook + Drupal SDC integration.
+- [drupal-sdc-components](https://github.com/mykolapodpriatov/drupal-sdc-components) - Accessible SDCs: card, accordion, tabs, hero, breadcrumb, alert, pager.
 - [Components](https://www.drupal.org/project/components) - Namespaced Twig templates outside `templates/`.
 - [Twig Field Value](https://www.drupal.org/project/twig_field_value) - Access raw field values in Twig.
 
